@@ -1,0 +1,17 @@
+order_id,order_date,customer_name,product,category,region,quantity,unit_price,discount
+1001,2026-01-05,Arun,Laptop,Electronics,South,2,55000,0.10
+1002,2026-01-06,Priya,Mouse,Accessories,North,5,800,0.00
+1003,2026-01-07,Rahul,Keyboard,Accessories,West,3,1500,0.05
+1004,2026-01-08,Ananya,Monitor,Electronics,East,1,12000,0.10
+1005,2026-01-09,Kiran,Desk,Furniture,South,2,8500,0.00
+1006,2026-01-10,Meera,Chair,Furniture,North,4,4500,0.05
+1007,2026-01-11,Arjun,Laptop,Electronics,West,1,55000,0.15
+1008,2026-01-12,Sneha,Mouse,Accessories,East,6,800,0.00
+1009,2026-01-13,Vikram,Monitor,Electronics,South,2,12000,0.05
+1010,2026-01-14,Divya,Desk,Furniture,West,1,8500,0.10
+1010,2026-01-14,Divya,Desk,Furniture,West,1,8500,0.10
+1011,2026-01-15,,Laptop,Electronics,South,1,55000,0.05
+1012,2026-01-16,Ravi,Mouse,Accessories,North,,800,0.00
+1013,invalid-date,Neha,Chair,Furniture,East,2,4500,0.05
+1014,2026-01-18,Manoj,Keyboard,Accessories,West,-2,1500,0.00
+1015,2026-01-19,Pooja,Monitor,Electronics,South,1,-12000,0.10
